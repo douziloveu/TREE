@@ -1,0 +1,7 @@
+{
+  "name": "Pink Cyber Christmas - Closing",
+  "description": "A high-end 3D interactive Christmas experience featuring instanced geometry, gesture control via MediaPipe, and a dreamy black-pink aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
